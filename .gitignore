@@ -1,0 +1,24 @@
+# Local Python environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3

@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-sqlalchemy
+bcrypt
+PyJWT
+scikit-learn
+numpy
+Werkzeug
+groq
+python-dotenv
+PyMySQL
