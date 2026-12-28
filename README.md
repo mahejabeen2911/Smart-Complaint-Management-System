@@ -32,3 +32,16 @@ From the project root, open a terminal and run:
 .\.venv\Scripts\Activate.ps1
 pip install -r .\backend\requirements.txt
 python .\backend\app.py
+```
+
+### 2. Frontend
+
+Open a new terminal and run:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL shown in the terminal to access the application.
